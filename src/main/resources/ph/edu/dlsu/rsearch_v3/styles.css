@@ -1,0 +1,352 @@
+/* ==========================================================================
+   BASE & SHARED STYLES
+   ========================================================================== */
+
+.root {
+    -fx-font-family: 'System'; /* A default font, can be 'Arial' or others */
+    -fx-background-color: #FFFFFF;
+}
+
+.label-error {
+    -fx-text-fill: #DC3545; /* A standard error red */
+}
+
+/* ==========================================================================
+   BUTTON STYLES
+   ========================================================================== */
+
+.button-primary {
+    -fx-background-color: #1E90FF; /* DodgerBlue */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+}
+.button-primary:hover {
+    -fx-background-color: #1C86EE; /* A slightly darker blue */
+}
+
+.button-secondary {
+    -fx-background-color: #6c757d; /* A neutral gray */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+}
+.button-secondary:hover {
+    -fx-background-color: #5a6268;
+}
+
+.button-danger {
+    -fx-background-color: #DC3545; /* A standard danger red */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+}
+.button-danger:hover {
+    -fx-background-color: #C82333;
+}
+
+/* The square red 'X' button in Paper Details */
+.close-button-square {
+    -fx-background-color: #E81123;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 4px;
+    -fx-min-width: 30px; -fx-max-width: 30px;
+    -fx-min-height: 30px; -fx-max-height: 30px;
+    -fx-padding: 0;
+    -fx-cursor: hand;
+}
+.close-button-square:hover {
+    -fx-background-color: #C82333;
+}
+
+/* Style for Refresh button to match primary buttons */
+.button-refresh {
+    -fx-background-color: #1E90FF;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+}
+.button-refresh:hover {
+    -fx-background-color: #1C86EE;
+}
+
+/* ==========================================================================
+   ADMIN & SHARED COMPONENTS (TABLES, TABS)
+   ========================================================================== */
+
+.table-view {
+    -fx-border-color: #DDDDDD;
+}
+.table-view .column-header-background {
+    -fx-background-color: #333333;
+}
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-size: 40;
+}
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 0 10;
+}
+.table-view .table-row-cell:selected {
+    -fx-background-color: #1E90FF;
+    -fx-text-background-color: white;
+}
+
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #E0E0E0;
+}
+.tab-pane .tab {
+    -fx-background-color: #F4F4F4;
+    -fx-padding: 10 20;
+}
+.tab-pane .tab:selected {
+    -fx-background-color: #FFFFFF;
+}
+.tab-pane .tab .tab-label {
+    -fx-text-fill: #333333;
+    -fx-font-weight: bold;
+}
+
+/* ==========================================================================
+   STUDENT DASHBOARD STYLES
+   ========================================================================== */
+
+.search-field {
+    -fx-background-radius: 20;
+    -fx-padding: 8 15;
+    -fx-font-size: 14px;
+    -fx-border-color: #CCCCCC;
+    -fx-border-radius: 20;
+    -fx-border-width: 1px;
+    -fx-prompt-text-fill: #888888;
+}
+.search-field:focused {
+    -fx-border-color: #1E90FF;
+}
+
+.toggle-button-year {
+    -fx-background-color: transparent;
+    -fx-text-fill: #6c757d;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20;
+    -fx-border-color: #6c757d;
+    -fx-border-radius: 20;
+    -fx-padding: 5 15;
+    -fx-cursor: hand;
+}
+.toggle-button-year:selected {
+    -fx-background-color: #6c757d;
+    -fx-text-fill: white;
+}
+
+.category-button {
+    -fx-background-color: white;
+    -fx-text-fill: #495057;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-pref-height: 40px;
+    -fx-padding: 0 15px 0 10px;
+    -fx-border-color: #ced4da;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-content-display: left;
+    -fx-graphic-text-gap: 8;
+}
+.category-button:hover {
+    -fx-background-color: #f8f9fa;
+}
+.category-button:selected {
+    -fx-background-color: #1E90FF;
+    -fx-text-fill: white;
+    -fx-border-color: #1E90FF;
+}
+/* Special case for the 'All' button which has no icon */
+#allButton { -fx-padding: 0 20px; }
+
+.icon-svg-path-rect {
+    -fx-fill: #495057;
+    -fx-scale-x: 0.8;
+    -fx-scale-y: 0.8;
+}
+.category-button:selected .icon-svg-path-rect {
+    -fx-fill: white;
+}
+
+.result-card {
+    -fx-padding: 15px;
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 10, 0, 0, 5);
+}
+.result-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-fill: #005A9C;
+}
+.result-meta {
+    -fx-font-size: 13px;
+    -fx-fill: #6C757D;
+}
+.placeholder-label {
+    -fx-font-size: 16px;
+    -fx-text-fill: #888;
+    -fx-padding: 50 0;
+}
+
+/* ==========================================================================
+   SORT SETTINGS PANE (STUDENT DASHBOARD)
+   ========================================================================== */
+
+.sort-settings-pane {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #DDDDDD;
+    -fx-border-width: 0 1 1 0;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 20, 0, 5, 0);
+}
+.header-title-small {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+.header-title-large {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+.sort-label {
+    -fx-text-fill: #333333;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-min-width: 110;
+    -fx-padding: 5 0 0 0;
+}
+.toggle-button-filter {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #ced4da;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 5 12;
+}
+.toggle-button-filter:selected {
+    -fx-background-color: #17a2b8;
+    -fx-text-fill: white;
+    -fx-border-color: transparent;
+}
+.toggle-button-filter-iconic {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #ced4da;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-padding: 1 8;
+}
+.toggle-button-filter-iconic:selected {
+    -fx-background-color: #17a2b8;
+    -fx-text-fill: white;
+    -fx-border-color: transparent;
+}
+.sort-settings-pane .text-field, .sort-settings-pane .combo-box {
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+}
+
+/* ==========================================================================
+   PAPER DETAILS VIEW STYLES
+   ========================================================================== */
+
+.details-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-fill: #222;
+}
+.details-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #888;
+    -fx-font-size: 14px;
+    -fx-padding: 2 0 0 0; /* Vertical alignment */
+}
+.details-value {
+    -fx-fill: #444;
+    -fx-font-size: 14px;
+}
+.details-value-abstract {
+    -fx-text-alignment: justify;
+    -fx-fill: #444;
+    -fx-font-size: 14px;
+}
+.details-bottom-bar {
+    -fx-background-color: #fdfdfd;
+    -fx-border-color: #e0e0e0 transparent transparent transparent;
+    -fx-border-width: 1;
+}
+
+/* ==========================================================================
+   ADD/EDIT DOCUMENT DIALOG
+   ========================================================================== */
+
+.custom-dialog-pane {
+    -fx-background-color: #F8F9FA;
+}
+.custom-dialog-pane .label {
+    -fx-text-fill: #333333;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 5 0 0 0;
+}
+.custom-dialog-pane .text-field,
+.custom-dialog-pane .text-area,
+.custom-dialog-pane .combo-box {
+    -fx-background-color: white;
+    -fx-text-fill: #333333;
+    -fx-font-size: 13px;
+    -fx-border-color: #ced4da;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-prompt-text-fill: #888888;
+}
+.custom-dialog-pane .text-area .content {
+    -fx-background-color: inherit;
+}
+.custom-dialog-pane .text-field:focused,
+.custom-dialog-pane .text-area:focused,
+.custom-dialog-pane .combo-box:focused {
+    -fx-border-color: #1E90FF;
+    -fx-effect: dropshadow(three-pass-box, #a0d3ff, 5, 0, 0, 0);
+}
+.custom-dialog-pane .button {
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-padding: 8 20;
+    -fx-cursor: hand;
+}
+.custom-dialog-pane .button:default {
+    -fx-background-color: #1E90FF;
+    -fx-text-fill: white;
+}
+.custom-dialog-pane .button:default:hover {
+    -fx-background-color: #1C86EE;
+}
+.custom-dialog-pane .button:cancel {
+    -fx-background-color: #6c757d;
+    -fx-text-fill: white;
+}
+.custom-dialog-pane .button:cancel:hover {
+    -fx-background-color: #5a6268;
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch4jConfig>
+  <dontWrapJar>false</dontWrapJar>
+  <headerType>gui</headerType>
+  <jar>C:\Users\CA_SGX\Desktop\Term 3 Files\LBYCPEI\IdeaProjects\R-Search_Final\out\artifacts\rsearch_v3_jar\rsearch_v3.jar</jar>
+  <outfile>C:\Users\CA_SGX\Desktop\Term 3 Files\LBYCPEI\IdeaProjects\R-Search_Final\R-Search\R-Search.exe</outfile>
+  <errTitle></errTitle>
+  <cmdLine></cmdLine>
+  <chdir>.</chdir>
+  <priority>normal</priority>
+  <downloadUrl></downloadUrl>
+  <supportUrl></supportUrl>
+  <stayAlive>false</stayAlive>
+  <restartOnCrash>false</restartOnCrash>
+  <manifest></manifest>
+  <icon></icon>
+  <singleInstance>
+    <mutexName>R-Search</mutexName>
+    <windowTitle>R-Search </windowTitle>
+  </singleInstance>
+  <jre>
+    <path>JRE</path>
+    <requiresJdk>false</requiresJdk>
+    <requires64Bit>false</requires64Bit>
+    <minVersion></minVersion>
+    <maxVersion></maxVersion>
+    <opt>-Dprism.order=sw</opt>
+    <opt>-Dprism.verbose=true</opt>
+  </jre>
+</launch4jConfig>

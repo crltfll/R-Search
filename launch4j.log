@@ -1,0 +1,20 @@
+
+
+Version:	3.50
+CmdLine:	C:\Users\CA_SGX\Desktop\Term 3 Files\LBYCPEI\IdeaProjects\R-Search_Final\R-Search.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\CA_SGX\Desktop\Term 3 Files\LBYCPEI\IdeaProjects\R-Search_Final\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Users\CA_SGX\.jdks\openjdk-24.0.1
+Substitute:	PATH = C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\MATLAB\R2025a\bin;C:\Users\CA_SGX\.jdks\openjdk-24.0.1\bin;C:\Users\CA_SGX\AppData\Local\Programs\Python\Python310\Scripts\;C:\Users\CA_SGX\AppData\Local\Programs\Python\Python310\;C:\Users\CA_SGX\AppData\Local\Microsoft\WindowsApps;C:\Users\CA_SGX\AppData\Local\Programs\Microsoft VS Code\bin;C:\msys64\ucrt64\bin;C:\msys64\mingw64\bin;;C:\Users\CA_SGX\.jdks\openjdk-24.0.1\bin
+JRE paths:	C:\Users\CA_SGX\.jdks\openjdk-24.0.1;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\MATLAB\R2025a\bin;C:\Users\CA_SGX\.jdks\openjdk-24.0.1\bin;C:\Users\CA_SGX\AppData\Local\Programs\Python\Python310\Scripts\;C:\Users\CA_SGX\AppData\Local\Programs\Python\Python310\;C:\Users\CA_SGX\AppData\Local\Microsoft\WindowsApps;C:\Users\CA_SGX\AppData\Local\Programs\Microsoft VS Code\bin;C:\msys64\ucrt64\bin;C:\msys64\mingw64\bin;;C:\Users\CA_SGX\.jdks\openjdk-24.0.1\bin
+Check launcher:	C:\Users\CA_SGX\.jdks\openjdk-24.0.1\bin\javaw.exe (OK)
+Version string: 1.024.000_001 / 64-Bit (OK)
+Launcher:	C:\Users\CA_SGX\.jdks\openjdk-24.0.1\bin\javaw.exe
+Launcher args:	-jar "C:\Users\CA_SGX\Desktop\Term 3 Files\LBYCPEI\IdeaProjects\R-Search_Final\R-Search.exe"
+Args length:	92/32768 chars
+Exit code:	0

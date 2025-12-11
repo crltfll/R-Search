@@ -1,0 +1,9 @@
+user_id,username,hashed_password,user_type
+1,admin,$2a$10$y.JvyyxKki0FhlZWcddIoO1zgqShYA1nHDS554fG9P6dImZOsQLfm,admin
+2,Zander,$2a$10$O6Q2S0Ogz1Ez0lQ3CAvfDOOmUaZajfm2.E7JyMxmyKLjfj/K2xRji,student
+3,Ivo,$2a$10$n7LjaWJUKLUNPVUKC5NbvuMwsLbOLpBIL6RVaz7kNsoqnOp4uRLHy,admin
+4,Holoyohoy,$2a$10$Z0j2EucOfJKezD5/LsPPjegEPEsGOcon/4YXAtIT5n0hKJHDT7K2e,admin
+5,LBYCPEI,$2a$10$qXcA8q0amgegj53jkOcZe.zV/7NyXIOOssr9vyQF8FyJesbbMui2a,student
+6,dino,$2a$10$MkORzhM/Df7.EMuO.HCCF.upfQpIbGKAQNCbXzfrMpGK9/WyLh15S,student
+7,CPEI,$2a$10$jCC9rQsSKrtrsh5ovYrezOLyjUN.Y5TSSFO2B7ZFZa3Qk/ILWO3UG,student
+8,placeholder,$2a$10$A8mycVavVl4JTViDC299jeIZxx2AeJRrinLzpAaLzajhr1BmeDqUe,student
